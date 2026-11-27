@@ -1,0 +1,217 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+ margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #947b63;
+  color: #f4ece4;
+  }
+
+.pagina {
+ width: 100%;
+  max-width: none;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: #16110b;
+  background-image:
+    linear-gradient(45deg, rgb(73, 47, 23), rgba(102, 80, 56, 0.644)),
+    linear-gradient(rgb(230, 221, 213), rgb(85, 60, 25));
+  background-size: 16px 16px, 100% 100%;
+  background-blend-mode: hard-light;
+}
+
+.encabezado {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 50px 28px;
+  background-color: #241b11;
+  color: #ffffff;
+}
+
+.logo {
+  font-size: 3.5rem;
+  font-weight: bold;
+  text-decoration: none;
+  color: inherit;
+}
+
+.navegacion {
+  display: flex;
+  gap: 24px;
+}
+.navegacion a {
+  text-decoration: none;
+  color: inherit;
+  font-size: 1.35rem;
+  padding: 9px 12px;
+  border-radius: 8px;
+}
+
+.navegacion a:hover {
+  background-color: #b88214;
+  color: #ffffff;
+}
+
+.cuerpo {
+ display: flex;
+  align-items: stretch;
+  flex: 1;
+  gap: 28px;
+  padding: 28px;
+}
+
+.barra-lateral {
+  flex: 0 0 220px;
+  background-color: #241b11;
+  border-radius: 12px;
+  padding: 18px 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+.titulo-lateral {
+  margin: 0 0 14px 4px;
+  font-size: 1.50rem;
+  font-weight: bold;
+  color: #ffffff;
+}
+
+.lista-categorias {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.lista-categorias li {
+  padding: 9px 12px;
+  border-radius: 8px;
+  font-size: 1.0rem;
+  color: #ffffff;
+}
+
+.lista-categorias li:hover {
+  color: #ffffff;
+  background-color: #b88214;
+  cursor: pointer;
+}
+
+.seccion-menu {
+  flex: 1;
+  min-width: 0;
+}
+
+.titulo-menu {
+  margin: 0 0 18px;
+  font-size: 2.35rem;
+  font-weight: bold;
+  color: #ffffff;
+}
+
+.lista-productos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  max-width: 790px; 
+}
+
+.tarjeta {
+  width: 250px;
+  background-color: #504031;
+  border: 1px solid #231d17;
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.nombre {
+  margin: 14px 14px 6px;
+  font-size: 1.25rem;
+  font-weight: bold;
+  color: #f6f0ea;
+}
+
+.descripcion {
+  margin: 0 14px 12px;
+  font-size: 0.85rem;
+  line-height: 1.35;
+  color: #a99c91;
+}
+
+.precio {
+  margin: 0 14px 14px;
+  font-size: 0.95rem;
+  font-weight: bold;
+  color: #f6f0ea;
+}
+
+.btn-agregar {
+  margin: auto 14px 14px;
+  padding: 9px 12px;
+  border: none;
+  border-radius: 7px;
+  background-color: #cbb5a7;
+  color: #1f1610;
+  font-size: 0.88rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.tarjeta:hover .nombre {
+  color: #e6b85c;
+}
+
+.btn-agregar:hover {
+  background-color: #b88214;
+  color: #090807;
+}
+
+.producto-del-dia {
+  order: -1;
+  background-color: #504031;
+  border: 2px solid #b88214;
+}
+.etiqueta-dia {
+  align-self: flex-start;
+  margin: 12px 14px 4px;
+  padding: 5px 10px;
+  border-radius: 6px;
+  background-color: #b88214;
+  color: #080603;
+  font-size: 0.90rem;
+  font-weight: bold;
+}
+
+.pie {
+  display: flex;
+  gap: 24px;
+  padding: 20px 28px;
+  background-color: #decbc0;
+  color: #261910;
+}
+
+.columna-pie {
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+.columna-pie h2 {
+  margin: 0 0 8px;
+  font-size: 1.40rem;
+  font-weight: bold;
+}
+
+.columna-pie p {
+  margin: 3px 0;
+  font-size: 1.10rem;
+  color: #3a291e;
+}
